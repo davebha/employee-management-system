@@ -1,0 +1,16 @@
+# Python
+pycache/
+*.pyc
+.venv/
+venv/
+
+# Database
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+
+# Frontend
+node_modules/
+dist/

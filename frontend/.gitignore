@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+#Python
+pycache/
+*.pyc
+.venv/
+venv/
